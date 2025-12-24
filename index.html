@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- PASSWORD SCREEN -->
+    <div id="password-screen">
+      <div class="password-box">
+        <h2>🔐 Akses Khusus</h2>
+        <p>Masukkan password untuk melanjutkan</p>
+
+        <input type="password" id="password-input" placeholder="Password..." />
+
+        <button onclick="checkPassword()">Masuk</button>
+
+        <span id="error-msg">Password salah</span>
+      </div>
+    </div>
+
+    <!-- BACKGROUND EFFECT -->
+    <div class="bg-glow"></div>
+    <div class="stars"></div>
+    <div class="twinkle-stars"></div>
+    <!-- DECORATIONS -->
+    <div class="floating-hearts"></div>
+    <div class="heart-explosion"></div>
+
+    <div id="main-content">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="content">
+          <h2 class="fade-up">🎉 Happy Birthday Kanjeng:^ 🎉</h2>
+          <h1 class="fade-up delay">Iik Aminatul Fazilah</h1>
+          <p class="fade-up delay-2">
+            Selamat ulang tahun untuk salah satu orang paling baik dan paling lucu dalam hidupku. Semoga impian dan tujuanmu menjadi kenyataan karena kamu pantas mendapatkan semua hal baik balam hidup. ILoveYou ❤️
+          </p>
+          <button class="btn fade-up delay-3" onclick="playMusic()">Putar Musik 🎵</button>
+          <div class="music-player fade-up delay-3">
+            <button onclick="playSong(1)">🎶 A Thousand Year</button>
+            <button onclick="playSong(2)">🎵 Happy Birthday</button>
+            <button onclick="playSong(3)">🎼 Stand By Me</button>
+          </div>
+
+          <audio id="song1" src="Christina Perri - A Thousand Years _ Piano Cover with Strings (with Lyrics & PIANO SHEET).mp3"></audio>
+          <audio id="song2" src="videoplayback.mp3"></audio>
+          <audio id="song3" src="Oasis - Stand By Me (Official Video).mp3"></audio>
+        </div>
+      </section>
+
+      <!-- MEMORI -->
+      <section class="memori">
+        <h2 class="section-title reveal">Memori Perjalanan</h2>
+        <p class="section-sub reveal">Semoga tidak ada lagi yang merasa sendirian meski ia pulang ketempat yang katanya rumah. 🤍</p>
+
+        <div class="journey">
+          <div class="journey-item reveal">
+            <img src="foto1.jpeg" alt="Memori 1" />
+            <div class="journey-text">
+              <h3>Awal Bertemu</h3>
+              <p>Hari sederhana yang tidak kami sangka akan menjadi awal dari segalanya.</p>
+            </div>
+          </div>
+
+          <div class="journey-item reverse reveal">
+            <img src="foto2.jpeg" alt="Memori 2" />
+            <div class="journey-text">
+              <h3>Perjalanan Pertama</h3>
+              <p>Tertawa, lelah, dan bahagia menyatu dalam satu perjalanan.</p>
+            </div>
+          </div>
+
+          <div class="journey-item reveal">
+            <img src="foto3.jpeg" alt="Memori 3" />
+            <div class="journey-text">
+              <h3>Momen Tak Terlupakan</h3>
+              <p>Waktu boleh berlalu, tapi kenangan ini akan selalu tinggal.</p>
+            </div>
+          </div>
+
+          <div class="journey-item reverse reveal">
+            <img src="foto4.jpeg" alt="Memori 4" />
+            <div class="journey-text">
+              <h3>Hari Ini & Selamanya</h3>
+              <p>
+                Ini bukan tentang seumuran, lebih tua, atau lebih muda. Ini tentang menyeimbangkan hidup dan bisa berjalan beriringan. yang memberi kenyamanan di sisi dan sebagainya. Tentang tawa bersama, saling support, mendoakan satu sama
+                lain, berbicara lepas tak terbatas tanpa berfikir ini pantas atau tidak. Ketika dunia begitu kejam dia menjadi tempatmu untuk pulang yang bisa membantu sabar dan berusaha mengerti menski sulit, menerimamu apa adanya meskipun
+                kau seadanya. Masa lalu tidak kamu persoalkan karna tau yang membentuknya sekarang. Kekurangan masing-masing adalah tugas bersama untuk saling menerima dan memperbaiki agar jadi lebih baik.🫂<br />
+                Tulisan ini di buat di pagerhaur, ( gang depan), 25 Desember 2025 <br />
+                Andika Maulana Apriansyah
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--maps-->
+      <section class="maps reveal">
+        <h2 class="section-title">Jarak Kita</h2>
+        <p class="section-sub">Sejauh apapun jaraknya, rasa ini tetap dekat 🤍</p>
+
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m26!1m12!1m3!1d62354.50422654123!2d106.5742015114929!3d-6.321368310176347!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m11!3e9!4m3!3m2!1d-6.291514299999999!2d106.6437583!4m5!1s0x2e69e323d85dfc0d%3A0xb19f7da04a797003!2sIkan%20Asin%20Mang%20Ajo!3m2!1d-6.3454353999999995!2d106.5610811!5e0!3m2!1sid!2sid!4v1766603964826!5m2!1sid!2sid"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        >
+        </iframe>
+      </section>
+
+      <!--ucapan-->
+      <section class="closing reveal">
+        <h2>Terima Kasih 🤍</h2>
+        <p>Terima kasih sudah hadir dan membuat hidupku jauh lebih berarti dari sebelumnya.</p>
+        <span> “Bukan tentang seberapa lama, tapi seberapa tulus kita menjalaninya.” </span>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
