@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
 /* =========================
    PASSWORD SYSTEM
 ========================= */
-const PASSWORD = "123"; // 🔑 GANTI DI SINI
+const PASSWORD = "1725"; // 🔑 GANTI DI SINI
 
 function checkPassword() {
   const input = document.getElementById("password-input").value;
